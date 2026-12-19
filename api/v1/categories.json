@@ -2,14 +2,15 @@
   "categories": [
     {
       "name": "Tools",
-      "count": 6,
+      "count": 7,
       "apps": [
+        "com.expressive.files",
         "com.buge.codeintegrator",
         "com.buge.files",
-        "moe.shizuku.privileged.api",
         "com.buge.appmanager",
+        "com.mjiutang.ngskg",
         "com.ganguydhrubo.aira",
-        "com.mjiutang.ngskg"
+        "moe.shizuku.privileged.api"
       ]
     },
     {
@@ -17,8 +18,8 @@
       "count": 3,
       "apps": [
         "com.buge.codeintegrator",
-        "moe.shizuku.privileged.api",
-        "com.buge.appmanager"
+        "com.buge.appmanager",
+        "moe.shizuku.privileged.api"
       ]
     },
     {
@@ -37,17 +38,17 @@
       ]
     },
     {
-      "name": "Video",
-      "count": 1,
-      "apps": [
-        "com.buge.player"
-      ]
-    },
-    {
       "name": "App Manager",
       "count": 1,
       "apps": [
         "com.buge.appmanager"
+      ]
+    },
+    {
+      "name": "Video",
+      "count": 1,
+      "apps": [
+        "com.buge.player"
       ]
     },
     {

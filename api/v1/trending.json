@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-19T02:34:27.221414Z",
+  "last_updated": "2026-12-19T02:36:42.854013Z",
   "trending": [
+    {
+      "package": "com.expressive.files",
+      "name": "AeroFiles",
+      "downloads": 0,
+      "rating": 0,
+      "trend_score": 0
+    },
     {
       "package": "com.buge.codeintegrator",
       "name": "Code Integrator",
@@ -16,8 +23,8 @@
       "trend_score": 0.0
     },
     {
-      "package": "moe.shizuku.privileged.api",
-      "name": "Shizuku",
+      "package": "com.buge.appmanager",
+      "name": "Buge App Manager",
       "downloads": 0,
       "rating": 0.0,
       "trend_score": 0.0
@@ -30,8 +37,8 @@
       "trend_score": 0.0
     },
     {
-      "package": "com.buge.appmanager",
-      "name": "Buge App Manager",
+      "package": "com.mjiutang.ngskg",
+      "name": "NGS-KG+",
       "downloads": 0,
       "rating": 0.0,
       "trend_score": 0.0
@@ -44,8 +51,8 @@
       "trend_score": 0
     },
     {
-      "package": "com.mjiutang.ngskg",
-      "name": "NGS-KG+",
+      "package": "moe.shizuku.privileged.api",
+      "name": "Shizuku",
       "downloads": 0,
       "rating": 0.0,
       "trend_score": 0.0
