@@ -2,13 +2,14 @@
   "categories": [
     {
       "name": "Tools",
-      "count": 5,
+      "count": 6,
       "apps": [
-        "com.buge.files",
-        "com.mjiutang.ngskg",
         "com.buge.codeintegrator",
+        "com.buge.files",
         "moe.shizuku.privileged.api",
-        "com.buge.appmanager"
+        "com.buge.appmanager",
+        "com.ganguydhrubo.aira",
+        "com.mjiutang.ngskg"
       ]
     },
     {
@@ -29,13 +30,6 @@
       ]
     },
     {
-      "name": "Video",
-      "count": 1,
-      "apps": [
-        "com.buge.player"
-      ]
-    },
-    {
       "name": "Files Management",
       "count": 1,
       "apps": [
@@ -43,10 +37,24 @@
       ]
     },
     {
+      "name": "Video",
+      "count": 1,
+      "apps": [
+        "com.buge.player"
+      ]
+    },
+    {
       "name": "App Manager",
       "count": 1,
       "apps": [
         "com.buge.appmanager"
+      ]
+    },
+    {
+      "name": "Productivity",
+      "count": 1,
+      "apps": [
+        "com.ganguydhrubo.aira"
       ]
     }
   ]

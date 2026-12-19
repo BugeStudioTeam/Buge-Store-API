@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-19T04:25:07.105798Z",
+  "last_updated": "2026-12-19T02:34:27.221414Z",
   "trending": [
     {
-      "package": "com.buge.player",
-      "name": "Buge Player",
+      "package": "com.buge.codeintegrator",
+      "name": "Code Integrator",
       "downloads": 0,
       "rating": 0.0,
       "trend_score": 0.0
@@ -16,20 +16,6 @@
       "trend_score": 0.0
     },
     {
-      "package": "com.mjiutang.ngskg",
-      "name": "NGS-KG+",
-      "downloads": 0,
-      "rating": 0.0,
-      "trend_score": 0.0
-    },
-    {
-      "package": "com.buge.codeintegrator",
-      "name": "Code Integrator",
-      "downloads": 0,
-      "rating": 0.0,
-      "trend_score": 0.0
-    },
-    {
       "package": "moe.shizuku.privileged.api",
       "name": "Shizuku",
       "downloads": 0,
@@ -37,8 +23,29 @@
       "trend_score": 0.0
     },
     {
+      "package": "com.buge.player",
+      "name": "Buge Player",
+      "downloads": 0,
+      "rating": 0.0,
+      "trend_score": 0.0
+    },
+    {
       "package": "com.buge.appmanager",
       "name": "Buge App Manager",
+      "downloads": 0,
+      "rating": 0.0,
+      "trend_score": 0.0
+    },
+    {
+      "package": "com.ganguydhrubo.aira",
+      "name": "Sahkarmi Aira",
+      "downloads": 0,
+      "rating": 0,
+      "trend_score": 0
+    },
+    {
+      "package": "com.mjiutang.ngskg",
+      "name": "NGS-KG+",
       "downloads": 0,
       "rating": 0.0,
       "trend_score": 0.0

@@ -1,39 +1,38 @@
 {
   "version": 1,
-  "last_updated": "2026-11-19T04:25:07.105236Z",
-  "total_apps": 6,
+  "last_updated": "2026-12-19T02:34:27.220950Z",
+  "total_apps": 7,
   "apps": [
     {
-      "package": "com.buge.player",
-      "name": "Buge Player",
-      "icon": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.buge.player/metadata/icon.webp",
-      "banner": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.buge.player/metadata/banner.webp",
+      "package": "com.buge.codeintegrator",
+      "name": "Code Integrator",
+      "icon": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.buge.codeintegrator/metadata/icon.webp",
+      "banner": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.buge.codeintegrator/metadata/banner.webp",
       "categories": [
-        "Music",
-        "Video"
+        "Tools",
+        "Utilities"
       ],
-      "latest_version": "1.5.8",
-      "download_url": "https://github.com/BugeStudioTeam/Buge-Player/releases/download/1.5.8/app-release.apk",
-      "size_mb": 14.3,
-      "signature": "CE:47:04:F8:B0:CD:8E:29:06:F3:77:49:D3:53:AB:66:E5:A5:4C:88",
-      "min_sdk": 26,
-      "target_sdk": 35,
+      "latest_version": "2.5.0",
+      "download_url": "https://github.com/BugeStudioTeam/Buge-Code-Integrator/releases/download/CodeIntegrator2.5.0/BugeCodeIntegrator-v2.5.0-release.apk",
+      "size_mb": 5.5,
+      "signature": "11:4F:C5:4A:9E:4E:B5:6E:78:9C:26:C6:E6:38:B2:B4:A3:5B:23:28",
+      "min_sdk": 21,
+      "target_sdk": 34,
       "developer": "BugeStudioTeam",
-      "changelog": "**1.5.8**\n\n  **Fixes** 🐛\n  - Fixed layout deformation on narrow screens\n  - Fixed shadow shape rendering\n  - Fixed \"Open with\" flow issues\n\n  **Optimizations** ⚡\n  - Improved overall user experience\n\n  **Contributors of this version:**\n  None\n",
-      "short_description": "A privacy-first Android music and video player with local and network playback",
-      "description": "Buge Player is a polished, privacy-first Android music and video player built with Kotlin, AndroidX Media3, and Material Design 3 Expressive. It combines local and network media playback with a modern interface, dynamic artwork colors, multilingual support, and a standalone floating player for media opened from other applications.\n\nFeatures\n\n- Local and Network Media: Play local audio and video, HTTP/HTTPS progressive media, and HLS/M3U8 streams.\n\n- Music Playback: Full Now Playing experience with queue management, shuffle, repeat modes, speed control, favourites, recent media, notification controls, and lock screen playback controls.\n\n- Video Playback: Embedded video, immersive full-screen mode, elevated seek controls, automatic control hiding, and first-frame extraction for artwork and dynamic colors.\n\n- Open with Buge Player: Open compatible audio and video from file managers, galleries, and other apps through ACTION_VIEW in a standalone floating player.\n\n- Personalization: Material Design 3 Expressive UI, dynamic artwork colors, preset accents, light/dark/system themes, and Google Sans Flex typography.\n\n- Languages: English, French, German, Russian, Portuguese, Brazilian Portuguese, Spanish, Simplified Chinese, Traditional Chinese, Arabic, Japanese, and Korean.\n\nPrivacy\n\n- No advertising SDKs, analytics SDKs, account sign-in, or cloud backend.\n- Favourites, queue entries, language selection, theme settings, and recent media remain on the device.\n- Device media permission is requested only when the user scans the library.\n\nLicense: GNU General Public License v3.0\n",
-      "featured": true,
+      "changelog": "**2.5.0**\n\n  **Changed** 🔧\n  - Completely rewritten framework\n  - Updated settings page template\n\n  **Fixes** 🐛\n  - Fixed language issues\n\n  **Contributors of this version:**\n  None\n",
+      "short_description": "Merge source code files from any project into a single text file for analysis, backup, and sharing",
+      "description": "Code Integrator is an Android utility app that merges source code files from any project folder into a single, well-organized text file. It simplifies code analysis, backup, and sharing by consolidating your entire project's source into one portable file.\n\nFeatures\n\n- Merge all source files into one text file for easy review and sharing\n- Project tree structure viewer with visual hierarchy\n- Custom file type filters to exclude images, audio, video, archives, binaries, and more\n- Auto-exclude build and .gradle folders to keep output clean\n- File size ranking to quickly spot large files\n- Material Design 3 UI with light and dark theme support\n\nSupported File Types\n\nIncluded: .java, .kt, .xml, .gradle, .txt, .md, .json, .sh, .bat, .gitignore\nExcluded by default: .jpg, .png, .mp3, .mp4, .zip, .exe, .pdf, .doc, .class, and more\n\nOutput Format\n\nThe generated file includes:\n- Project tree structure with folder and file icons\n- Complete content of each text file\n- File size ranking for quick identification of large files\n\nNote: Storage permission is required to access project folders.\n\nLicense: GNU General Public License v3.0\n",
+      "featured": false,
       "rating": 0.0,
       "rating_count": 0,
-      "website": "https://bugestudio.website/player/",
-      "source_code": "https://github.com/BugeStudioTeam/Buge-Player",
-      "release_date": "2026-08-23",
+      "website": "https://github.com/BugeStudioTeam/Buge-Code-Integrator",
+      "source_code": "https://github.com/BugeStudioTeam/Buge-Code-Integrator",
+      "release_date": "2026-08-02",
       "downloads": 0,
       "architectures": [
         "arm64-v8a",
         "armeabi-v7a",
-        "x86",
-        "x86_64"
+        "x86"
       ]
     },
     {
@@ -70,68 +69,6 @@
       ]
     },
     {
-      "package": "com.mjiutang.ngskg",
-      "name": "NGS-KG+",
-      "icon": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.mjiutang.ngskg/metadata/icon.webp",
-      "banner": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.mjiutang.ngskg/metadata/banner.webp",
-      "categories": [
-        "Music",
-        "Tools"
-      ],
-      "latest_version": "1.5.0-preview",
-      "download_url": "https://github.com/Tangmjiu/NGS-KG/releases/download/v1.5.0-preview/NGS-KG-arm64-v8a-release.apk",
-      "size_mb": 53.1,
-      "signature": "C8:8E:A7:9A:11:88:65:53:25:44:BA:5F:71:A4:EE:5B:94:BB:FF:75",
-      "min_sdk": 24,
-      "target_sdk": 36,
-      "developer": "Tangmjiu",
-      "changelog": "- 播放引擎从 just_audio 换成了 media_kit\n- UI 全面重写，新增侧边栏导航、MD3 动效\n- 新增播放队列管理、歌词增强、歌单收藏与多选操作\n- 集成 Navidrome 服务端支持\n\n· Replaced the playback engine from just_audio to media_kit for better performance and more features\n· Completely redesigned UI with new sidebar navigation, MD3 animations, and theming system\n· Added playback queue management, enhanced lyrics display, playlist favorites, and multi-select operations\n· Integrated Navidrome server support\n",
-      "short_description": "NGS-KG+ v1.5.0-preview Nightcord 2.0.0 Preview (Android)",
-      "description": "这是 NGS-KG+ 基于 Nightcord 2.0.0 的 Android 预览版本。\n\n本版本更新内容：\n- 播放引擎从 just_audio 换成了 media_kit，底层能力更强\n- UI 全面重写：新的侧边栏导航、MD3 动效和主题系统\n- 新增播放队列管理、歌词增强、歌单收藏与多选操作\n- 集成了 Navidrome 服务端支持\n\nThis is the Android preview version of NGS-KG+ based on Nightcord 2.0.0.\n\nNew in this version:\n\n· Replaced the playback engine from just_audio to media_kit for better performance and more features\n· Completely redesigned UI with new sidebar navigation, MD3 animations, and theming system\n· Added playback queue management, enhanced lyrics display, playlist favorites, and multi-select operations\n· Integrated Navidrome server support\n",
-      "featured": true,
-      "rating": 0.0,
-      "rating_count": 0,
-      "website": "https://github.com/Tangmjiu/NGS-KG",
-      "source_code": "https://github.com/Tangmjiu/NGS-KG",
-      "release_date": "2026-07-13",
-      "downloads": 0,
-      "architectures": [
-        "arm64-v8a"
-      ]
-    },
-    {
-      "package": "com.buge.codeintegrator",
-      "name": "Code Integrator",
-      "icon": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.buge.codeintegrator/metadata/icon.webp",
-      "banner": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.buge.codeintegrator/metadata/banner.webp",
-      "categories": [
-        "Tools",
-        "Utilities"
-      ],
-      "latest_version": "2.5.0",
-      "download_url": "https://github.com/BugeStudioTeam/Buge-Code-Integrator/releases/download/CodeIntegrator2.5.0/BugeCodeIntegrator-v2.5.0-release.apk",
-      "size_mb": 5.5,
-      "signature": "11:4F:C5:4A:9E:4E:B5:6E:78:9C:26:C6:E6:38:B2:B4:A3:5B:23:28",
-      "min_sdk": 21,
-      "target_sdk": 34,
-      "developer": "BugeStudioTeam",
-      "changelog": "**2.5.0**\n\n  **Changed** 🔧\n  - Completely rewritten framework\n  - Updated settings page template\n\n  **Fixes** 🐛\n  - Fixed language issues\n\n  **Contributors of this version:**\n  None\n",
-      "short_description": "Merge source code files from any project into a single text file for analysis, backup, and sharing",
-      "description": "Code Integrator is an Android utility app that merges source code files from any project folder into a single, well-organized text file. It simplifies code analysis, backup, and sharing by consolidating your entire project's source into one portable file.\n\nFeatures\n\n- Merge all source files into one text file for easy review and sharing\n- Project tree structure viewer with visual hierarchy\n- Custom file type filters to exclude images, audio, video, archives, binaries, and more\n- Auto-exclude build and .gradle folders to keep output clean\n- File size ranking to quickly spot large files\n- Material Design 3 UI with light and dark theme support\n\nSupported File Types\n\nIncluded: .java, .kt, .xml, .gradle, .txt, .md, .json, .sh, .bat, .gitignore\nExcluded by default: .jpg, .png, .mp3, .mp4, .zip, .exe, .pdf, .doc, .class, and more\n\nOutput Format\n\nThe generated file includes:\n- Project tree structure with folder and file icons\n- Complete content of each text file\n- File size ranking for quick identification of large files\n\nNote: Storage permission is required to access project folders.\n\nLicense: GNU General Public License v3.0\n",
-      "featured": false,
-      "rating": 0.0,
-      "rating_count": 0,
-      "website": "https://github.com/BugeStudioTeam/Buge-Code-Integrator",
-      "source_code": "https://github.com/BugeStudioTeam/Buge-Code-Integrator",
-      "release_date": "2026-08-02",
-      "downloads": 0,
-      "architectures": [
-        "arm64-v8a",
-        "armeabi-v7a",
-        "x86"
-      ]
-    },
-    {
       "package": "moe.shizuku.privileged.api",
       "name": "Shizuku",
       "icon": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/moe.shizuku.privileged.api/metadata/icon.webp",
@@ -156,6 +93,39 @@
       "website": "https://shizuku.rikka.app",
       "source_code": "https://github.com/RikkaApps/Shizuku",
       "release_date": "2025-05-25",
+      "downloads": 0,
+      "architectures": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ]
+    },
+    {
+      "package": "com.buge.player",
+      "name": "Buge Player",
+      "icon": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.buge.player/metadata/icon.webp",
+      "banner": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.buge.player/metadata/banner.webp",
+      "categories": [
+        "Music",
+        "Video"
+      ],
+      "latest_version": "1.5.8",
+      "download_url": "https://github.com/BugeStudioTeam/Buge-Player/releases/download/1.5.8/app-release.apk",
+      "size_mb": 14.3,
+      "signature": "CE:47:04:F8:B0:CD:8E:29:06:F3:77:49:D3:53:AB:66:E5:A5:4C:88",
+      "min_sdk": 26,
+      "target_sdk": 35,
+      "developer": "BugeStudioTeam",
+      "changelog": "**1.5.8**\n\n  **Fixes** 🐛\n  - Fixed layout deformation on narrow screens\n  - Fixed shadow shape rendering\n  - Fixed \"Open with\" flow issues\n\n  **Optimizations** ⚡\n  - Improved overall user experience\n\n  **Contributors of this version:**\n  None\n",
+      "short_description": "A privacy-first Android music and video player with local and network playback",
+      "description": "Buge Player is a polished, privacy-first Android music and video player built with Kotlin, AndroidX Media3, and Material Design 3 Expressive. It combines local and network media playback with a modern interface, dynamic artwork colors, multilingual support, and a standalone floating player for media opened from other applications.\n\nFeatures\n\n- Local and Network Media: Play local audio and video, HTTP/HTTPS progressive media, and HLS/M3U8 streams.\n\n- Music Playback: Full Now Playing experience with queue management, shuffle, repeat modes, speed control, favourites, recent media, notification controls, and lock screen playback controls.\n\n- Video Playback: Embedded video, immersive full-screen mode, elevated seek controls, automatic control hiding, and first-frame extraction for artwork and dynamic colors.\n\n- Open with Buge Player: Open compatible audio and video from file managers, galleries, and other apps through ACTION_VIEW in a standalone floating player.\n\n- Personalization: Material Design 3 Expressive UI, dynamic artwork colors, preset accents, light/dark/system themes, and Google Sans Flex typography.\n\n- Languages: English, French, German, Russian, Portuguese, Brazilian Portuguese, Spanish, Simplified Chinese, Traditional Chinese, Arabic, Japanese, and Korean.\n\nPrivacy\n\n- No advertising SDKs, analytics SDKs, account sign-in, or cloud backend.\n- Favourites, queue entries, language selection, theme settings, and recent media remain on the device.\n- Device media permission is requested only when the user scans the library.\n\nLicense: GNU General Public License v3.0\n",
+      "featured": true,
+      "rating": 0.0,
+      "rating_count": 0,
+      "website": "https://bugestudio.website/player/",
+      "source_code": "https://github.com/BugeStudioTeam/Buge-Player",
+      "release_date": "2026-08-23",
       "downloads": 0,
       "architectures": [
         "arm64-v8a",
@@ -196,6 +166,66 @@
         "armeabi-v7a",
         "x86",
         "x86_64"
+      ]
+    },
+    {
+      "package": "com.ganguydhrubo.aira",
+      "name": "Sahkarmi Aira",
+      "icon": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.ganguydhrubo.aira/metadata/icon.webp",
+      "banner": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.ganguydhrubo.aira/metadata/banner.webp",
+      "categories": [
+        "Tools",
+        "Productivity"
+      ],
+      "latest_version": "0.1.54",
+      "download_url": "https://github.com/ganguydhrubo/Aira/releases/download/v0.1.54/Aira.apk",
+      "size_mb": 130.56,
+      "signature": "0C:AD:4D:67:6D:CA:2B:65:CF:62:4E:1A:B7:25:9D:B3:02:3E:6C:AC",
+      "min_sdk": 29,
+      "target_sdk": 35,
+      "developer": "Dhrubo Gangopadhyay",
+      "changelog": "English interface and guides, earlier pairing notification permission prompt, updated voice provider order.",
+      "short_description": "Open-source Android AI assistant with optional phone control.",
+      "description": "Aira uses a compatible AI endpoint you choose for chat, web browsing and supported phone tasks.\nOptional Android Accessibility can read window content, capture screenshots and perform gestures after activation.\nTask content can go to configured providers. Bundled Google ML Kit OCR can report diagnostics.\nThis APK uses a debug signing certificate. Upgrading from 0.1.53 can require uninstalling the old version.\n",
+      "featured": false,
+      "rating": 0,
+      "rating_count": 0,
+      "website": "https://sahkarmi.site/aira",
+      "source_code": "https://github.com/ganguydhrubo/Aira",
+      "release_date": "2026-11-29",
+      "downloads": 0,
+      "architectures": [
+        "arm64-v8a"
+      ]
+    },
+    {
+      "package": "com.mjiutang.ngskg",
+      "name": "NGS-KG+",
+      "icon": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.mjiutang.ngskg/metadata/icon.webp",
+      "banner": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/com.mjiutang.ngskg/metadata/banner.webp",
+      "categories": [
+        "Music",
+        "Tools"
+      ],
+      "latest_version": "1.5.0-preview",
+      "download_url": "https://github.com/Tangmjiu/NGS-KG/releases/download/v1.5.0-preview/NGS-KG-arm64-v8a-release.apk",
+      "size_mb": 53.1,
+      "signature": "C8:8E:A7:9A:11:88:65:53:25:44:BA:5F:71:A4:EE:5B:94:BB:FF:75",
+      "min_sdk": 24,
+      "target_sdk": 36,
+      "developer": "Tangmjiu",
+      "changelog": "- 播放引擎从 just_audio 换成了 media_kit\n- UI 全面重写，新增侧边栏导航、MD3 动效\n- 新增播放队列管理、歌词增强、歌单收藏与多选操作\n- 集成 Navidrome 服务端支持\n\n· Replaced the playback engine from just_audio to media_kit for better performance and more features\n· Completely redesigned UI with new sidebar navigation, MD3 animations, and theming system\n· Added playback queue management, enhanced lyrics display, playlist favorites, and multi-select operations\n· Integrated Navidrome server support\n",
+      "short_description": "NGS-KG+ v1.5.0-preview Nightcord 2.0.0 Preview (Android)",
+      "description": "这是 NGS-KG+ 基于 Nightcord 2.0.0 的 Android 预览版本。\n\n本版本更新内容：\n- 播放引擎从 just_audio 换成了 media_kit，底层能力更强\n- UI 全面重写：新的侧边栏导航、MD3 动效和主题系统\n- 新增播放队列管理、歌词增强、歌单收藏与多选操作\n- 集成了 Navidrome 服务端支持\n\nThis is the Android preview version of NGS-KG+ based on Nightcord 2.0.0.\n\nNew in this version:\n\n· Replaced the playback engine from just_audio to media_kit for better performance and more features\n· Completely redesigned UI with new sidebar navigation, MD3 animations, and theming system\n· Added playback queue management, enhanced lyrics display, playlist favorites, and multi-select operations\n· Integrated Navidrome server support\n",
+      "featured": true,
+      "rating": 0.0,
+      "rating_count": 0,
+      "website": "https://github.com/Tangmjiu/NGS-KG",
+      "source_code": "https://github.com/Tangmjiu/NGS-KG",
+      "release_date": "2026-07-13",
+      "downloads": 0,
+      "architectures": [
+        "arm64-v8a"
       ]
     }
   ]
