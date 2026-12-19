@@ -1,0 +1,29 @@
+package_name: com.expressive.files
+app_name: AeroFiles
+developer: Abhinay Singh
+website: https://github.com/abhinaykuma/aerofiles
+source_code: https://github.com/abhinaykuma/aerofiles
+short_description: Manage files, edit images and PDFs, and protect documents in an encrypted vault.
+description: |
+  Browse local storage in tabs, move files between folders and connect to SMB, FTP or WebDAV servers. Transfer files to a PC over Wi-Fi with an optional session password.
+
+  Open Office documents, annotate PDFs, crop and compress photos, or turn images into PDFs. Save PDF edits directly back into the encrypted vault.
+
+  This is the MIT-licensed FOSS edition for Android 8 and later. It omits Google's document scanner and in-app update checks.
+versions:
+  - version_code: 23
+    version_name: "3.0"
+    release_date: "2026-12-17"
+    changelog: |
+      - Save PDF edits inside the encrypted vault.
+      - Protect Wi-Fi transfers with a session password.
+      - Improve file transfers, image decoding and Office previews.
+    apk:
+      primary_url: https://github.com/abhinaykuma/aerofiles/releases/download/v3.0/foss-aerofiles.v3.0.apk
+      sha256_hash: 56b7d5a0887e679a143d0beb1c97ed1f6313554eb5805d0fe085737770868b44
+      file_size_mb: 32.89
+signature_fingerprint: "AB:BA:CD:18:B7:C7:DF:50:C1:33:DD:8A:A4:62:CF:73:80:21:23:0E"
+min_sdk: 26
+target_sdk: 35
+architectures: [arm64-v8a, armeabi-v7a, x86, x86_64]
+categories: [Tools]
