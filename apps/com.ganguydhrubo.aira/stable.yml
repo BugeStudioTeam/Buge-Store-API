@@ -1,0 +1,28 @@
+package_name: com.ganguydhrubo.aira
+app_name: Sahkarmi Aira
+developer: Dhrubo Gangopadhyay
+website: https://sahkarmi.site/aira
+source_code: https://github.com/ganguydhrubo/Aira
+short_description: Open-source Android AI assistant with optional phone control.
+description: |
+  Aira uses a compatible AI endpoint you choose for chat, web browsing and supported phone tasks.
+  Optional Android Accessibility can read window content, capture screenshots and perform gestures after activation.
+  Task content can go to configured providers. Bundled Google ML Kit OCR can report diagnostics.
+  This APK uses a debug signing certificate. Upgrading from 0.1.53 can require uninstalling the old version.
+versions:
+  - version_code: 55
+    version_name: "0.1.54"
+    release_date: "2026-11-29"
+    changelog: English interface and guides, earlier pairing notification permission prompt, updated voice provider order.
+    apk:
+      primary_url: https://github.com/ganguydhrubo/Aira/releases/download/v0.1.54/Aira.apk
+      sha256_hash: 262b0607ac24fefe27df881e67dc3f2c8432d43bb0bd5b2a05c64a2eeb05bdda
+      file_size_mb: 130.56
+signature_fingerprint: "0C:AD:4D:67:6D:CA:2B:65:CF:62:4E:1A:B7:25:9D:B3:02:3E:6C:AC"
+min_sdk: 29
+target_sdk: 35
+architectures:
+  - arm64-v8a
+categories:
+  - Tools
+  - Productivity
