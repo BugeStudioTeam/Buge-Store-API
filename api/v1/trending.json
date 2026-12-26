@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T02:36:42.854013Z",
+  "last_updated": "2026-12-26T00:51:03.324918Z",
   "trending": [
     {
       "package": "com.expressive.files",
@@ -46,6 +46,13 @@
     {
       "package": "com.ganguydhrubo.aira",
       "name": "Sahkarmi Aira",
+      "downloads": 0,
+      "rating": 0,
+      "trend_score": 0
+    },
+    {
+      "package": "org.proxyworkbench.vpn",
+      "name": "Workbench VPN",
       "downloads": 0,
       "rating": 0,
       "trend_score": 0

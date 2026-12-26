@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-19T02:36:42.853429Z",
-  "total_apps": 8,
+  "last_updated": "2026-12-26T00:51:03.324236Z",
+  "total_apps": 9,
   "apps": [
     {
       "package": "com.expressive.files",
@@ -222,6 +222,35 @@
       "website": "https://sahkarmi.site/aira",
       "source_code": "https://github.com/ganguydhrubo/Aira",
       "release_date": "2026-11-29",
+      "downloads": 0,
+      "architectures": [
+        "arm64-v8a"
+      ]
+    },
+    {
+      "package": "org.proxyworkbench.vpn",
+      "name": "Workbench VPN",
+      "icon": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/org.proxyworkbench.vpn/metadata/icon.webp",
+      "banner": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Store-API/main/apps/org.proxyworkbench.vpn/metadata/banner.webp",
+      "categories": [
+        "Tools"
+      ],
+      "latest_version": "4.1.1",
+      "download_url": "https://github.com/DavidVoitenko/proxy-workbench/releases/download/v4.1.1/workbench-vpn-4.1.1-android-arm64.apk",
+      "size_mb": 26.69,
+      "signature": "07:C6:5F:0C:DF:60:25:4C:69:78:6F:08:33:9A:81:FF:B5:E3:B9:31",
+      "min_sdk": 29,
+      "target_sdk": 35,
+      "developer": "Proxy Workbench (Davyd Voitenko)",
+      "changelog": "- Updated project website and documentation.\n- Added a link to the new terms of use in the Android app.\n",
+      "short_description": "Free, open-source VPN from the Proxy Workbench project.",
+      "description": "Workbench VPN is the standalone GPL-3.0-only Android app from Proxy Workbench, a free, open-source VPN and free proxy project. It checks publicly listed servers from the device and can find another connection. An account or subscription is not needed. Public servers are operated by third parties, so the app does not promise anonymity.\n\nThis catalog entry points to the original developer-signed ARM64 APK for Android 10 or later. ARMv7 and x86_64 builds are available from the official project release.\n",
+      "featured": false,
+      "rating": 0,
+      "rating_count": 0,
+      "website": "https://proxyworkbench.com/",
+      "source_code": "https://github.com/DavidVoitenko/proxy-workbench",
+      "release_date": "2026-12-25",
       "downloads": 0,
       "architectures": [
         "arm64-v8a"

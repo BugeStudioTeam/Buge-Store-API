@@ -2,7 +2,7 @@
   "categories": [
     {
       "name": "Tools",
-      "count": 7,
+      "count": 8,
       "apps": [
         "com.expressive.files",
         "com.buge.codeintegrator",
@@ -10,6 +10,7 @@
         "com.buge.appmanager",
         "com.mjiutang.ngskg",
         "com.ganguydhrubo.aira",
+        "org.proxyworkbench.vpn",
         "moe.shizuku.privileged.api"
       ]
     },
