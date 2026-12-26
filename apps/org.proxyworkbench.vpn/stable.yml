@@ -1,0 +1,28 @@
+# The icon and banner are unchanged assets from Proxy Workbench v4.1.1.
+# Project branding remains subject to https://github.com/DavidVoitenko/proxy-workbench/blob/v4.1.1/TRADEMARKS.md.
+package_name: org.proxyworkbench.vpn
+app_name: Workbench VPN
+developer: Proxy Workbench (Davyd Voitenko)
+website: https://proxyworkbench.com/
+source_code: https://github.com/DavidVoitenko/proxy-workbench
+short_description: Free, open-source VPN from the Proxy Workbench project.
+description: |
+  Workbench VPN is the standalone GPL-3.0-only Android app from Proxy Workbench, a free, open-source VPN and free proxy project. It checks publicly listed servers from the device and can find another connection. An account or subscription is not needed. Public servers are operated by third parties, so the app does not promise anonymity.
+
+  This catalog entry points to the original developer-signed ARM64 APK for Android 10 or later. ARMv7 and x86_64 builds are available from the official project release.
+versions:
+  - version_code: 4001001
+    version_name: "4.1.1"
+    release_date: "2026-12-25"
+    changelog: |
+      - Updated project website and documentation.
+      - Added a link to the new terms of use in the Android app.
+    apk:
+      primary_url: https://github.com/DavidVoitenko/proxy-workbench/releases/download/v4.1.1/workbench-vpn-4.1.1-android-arm64.apk
+      sha256_hash: f808152896f311f46e9cc8b191d2ffbf9d13c2cd0cca574140d63abacbe92525
+      file_size_mb: 26.69
+signature_fingerprint: "07:C6:5F:0C:DF:60:25:4C:69:78:6F:08:33:9A:81:FF:B5:E3:B9:31"
+min_sdk: 29
+target_sdk: 35
+architectures: [arm64-v8a]
+categories: [Tools]
