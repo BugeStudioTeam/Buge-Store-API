@@ -1,0 +1,25 @@
+package_name: com.carbonvpn.app
+app_name: Carbon
+developer: Sina Mp
+website: https://sinamp00.github.io/Carbon/
+source_code: https://github.com/sinamp00/Carbon
+short_description: Free, open-source VPN client for Android.
+description: |
+  Carbon is a free, open-source VPN for Android 7 and newer, designed for heavily filtered networks. It includes several connection options, custom server imports and subscriptions, per-app routing, and connection sharing over hotspot or USB. It supports multiple engines including WireGuard, Xray and sing-box. Some options rely on external services; Mozilla options require a free Firefox account. It is not a guarantee of anonymity.
+
+  This catalog entry points to the original developer-published ARM64 APK. ARMv7 and x86_64 builds are available from the official release. Licensed under AGPL-3.0; Carbon 4 is modified from ZedSecure.
+versions:
+  - version_code: 4213
+    version_name: "4.2.1"
+    release_date: "2026-12-24"
+    changelog: |
+      - Reduced APK size and published architecture-specific Android builds.
+    apk:
+      primary_url: https://github.com/sinamp00/Carbon/releases/download/v4.2.1/carbon-4.2.1-arm64-v8a-release.apk
+      sha256_hash: 7fc60abcab8f118a361658e2307c21c9486aadedec882624f766697febce12ff
+      file_size_mb: 112.33
+signature_fingerprint: "81:7A:F3:76:5A:32:35:28:2D:8E:81:95:F5:6B:50:E3:82:C7:DD:91"
+min_sdk: 24
+target_sdk: 36
+architectures: [arm64-v8a]
+categories: [Tools]
