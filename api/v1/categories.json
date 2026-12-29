@@ -2,10 +2,11 @@
   "categories": [
     {
       "name": "Tools",
-      "count": 8,
+      "count": 9,
       "apps": [
         "com.expressive.files",
         "com.buge.codeintegrator",
+        "com.carbonvpn.app",
         "com.buge.files",
         "com.buge.appmanager",
         "com.mjiutang.ngskg",

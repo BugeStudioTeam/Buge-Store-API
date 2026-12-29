@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T00:51:03.324918Z",
+  "last_updated": "2026-12-29T15:14:20.966468Z",
   "trending": [
     {
       "package": "com.expressive.files",
@@ -14,6 +14,13 @@
       "downloads": 0,
       "rating": 0.0,
       "trend_score": 0.0
+    },
+    {
+      "package": "com.carbonvpn.app",
+      "name": "Carbon",
+      "downloads": 0,
+      "rating": 0,
+      "trend_score": 0
     },
     {
       "package": "com.buge.files",
