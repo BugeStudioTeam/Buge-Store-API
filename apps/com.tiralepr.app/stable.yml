@@ -1,0 +1,35 @@
+package_name: "com.tiralepr.app"
+app_name: "TÍRALE PR"
+developer: "TÍRALE PR"
+short_description: "La red social del futuro: crea, conecta y gana en una sola plataforma."
+description: |
+  TÍRALE PR es una red social creada en Puerto Rico que reúne lo mejor de las
+  plataformas sociales en una sola experiencia: perfiles, publicaciones,
+  fotos, videos, historias, mensajes y comunidad. Crea, conecta y gana.
+category: "social"
+icon_url: "https://tiralepr.com/assets/logo-tirale-final.png"
+website: "https://tiralepr.com"
+source_code_url: "https://github.com/shaseypr/tirale-pr"
+support_url: "https://github.com/shaseypr/tirale-pr/issues"
+tags:
+  - "social"
+  - "red-social"
+  - "puerto-rico"
+  - "comunidad"
+languages:
+  - "es"
+signature_fingerprint: "A4:C2:95:4E:A5:40:EA:8E:CF:A3:B8:DA:56:10:AE:0F:65:5A:DF:9D"
+versions:
+  - version_code: 2
+    version_name: "1.0"
+    release_date: "2026-12-18"
+    apk:
+      url: "https://github.com/shaseypr/tirale-pr/releases/download/v1.0/tirale-pr-v1.0.apk"
+      sha256: "784fe0feca2b7775fd597b99abc9f08fcf9bd9839e86d514043534b94fd656e1"
+      file_size_mb: 0.09
+      min_sdk: 24
+      target_sdk: 36
+      architectures:
+        - "universal"
+    changelog: |
+      Primera versión oficial de TÍRALE PR para Android.
